@@ -4,8 +4,9 @@ A production-shaped retrieval-augmented generation pipeline: hybrid lexical + de
 retrieval, reciprocal rank fusion, second-stage reranking, MMR diversity selection,
 and an evaluation harness that gates CI on retrieval regressions.
 
-[![CI](https://github.com/akasha-saleem/rag-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/akasha-saleem/rag-engine/actions)
+[![CI](https://github.com/akasha-saleem-dev/rag-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/akasha-saleem-dev/rag-engine/actions)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12-blue)
+![Tests](https://img.shields.io/badge/tests-50%20passing-brightgreen)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 ---
