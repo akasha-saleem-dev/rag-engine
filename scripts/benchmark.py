@@ -20,6 +20,9 @@ from ragengine.eval import evaluate, load_cases  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 
 ABLATIONS = {
+    # Both single-retriever arms are here on purpose: "hybrid wins" is only a
+    # claim if you can see what each half scores alone.
+    "bm25-only":         dict(use_hybrid=True,  use_mmr=False, dense_weight=0.0),
     "dense-only":        dict(use_hybrid=False, use_mmr=False),
     "hybrid-rrf":        dict(use_hybrid=True,  use_mmr=False),
     "hybrid-mmr":        dict(use_hybrid=True,  use_mmr=True),
