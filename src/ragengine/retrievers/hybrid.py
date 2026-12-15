@@ -28,7 +28,7 @@ def reciprocal_rank_fusion(
         raise ValueError("weights must match number of rankings")
 
     fused: dict[str, float] = defaultdict(float)
-    for ranking, w in zip(rankings, weights):
+    for ranking, w in zip(rankings, weights, strict=True):
         for rank, (doc_id, _score) in enumerate(ranking, start=1):
             fused[doc_id] += w / (k + rank)
     return sorted(fused.items(), key=lambda kv: -kv[1])[:top_k]
@@ -49,7 +49,7 @@ def normalized_score_fusion(
         weights = [1.0] * len(rankings)
 
     fused: dict[str, float] = defaultdict(float)
-    for ranking, w in zip(rankings, weights):
+    for ranking, w in zip(rankings, weights, strict=True):
         if not ranking:
             continue
         scores = [s for _, s in ranking]

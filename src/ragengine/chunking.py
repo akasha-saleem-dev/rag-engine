@@ -7,8 +7,8 @@ strategies with different cost/quality tradeoffs.
 from __future__ import annotations
 
 import re
+from collections.abc import Iterable
 from dataclasses import dataclass, field
-from typing import Iterable, Sequence
 
 _SENTENCE_RE = re.compile(r"(?<=[.!?])\s+(?=[A-Z0-9])")
 _PARAGRAPH_RE = re.compile(r"\n\s*\n")

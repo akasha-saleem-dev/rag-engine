@@ -73,6 +73,6 @@ class CrossEncoderReranker(Reranker):
         pairs = [[query, text] for _, text in candidates]
         scores = self.model.predict(pairs)
         ranked = sorted(
-            zip([c[0] for c in candidates], map(float, scores)), key=lambda kv: -kv[1]
+            zip([c[0] for c in candidates], map(float, scores), strict=True), key=lambda kv: -kv[1]
         )
         return ranked[:top_k]

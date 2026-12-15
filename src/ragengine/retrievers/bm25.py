@@ -16,7 +16,7 @@ _TOKEN_RE = re.compile(r"[a-z0-9]+")
 # Kept deliberately small. Aggressive stoplists hurt on technical corpora where
 # tokens like "not", "no" and "all" carry real meaning.
 STOPWORDS = frozenset(
-    "a an and are as at be by for from has have in is it its of on that the to was were will with".split()
+    ["a", "an", "and", "are", "as", "at", "be", "by", "for", "from", "has", "have", "in", "is", "it", "its", "of", "on", "that", "the", "to", "was", "were", "will", "with"]
 )
 
 
@@ -59,7 +59,7 @@ class BM25Index:
             self.postings[term].append(idx)
             self.doc_freq[term] += 1
 
-    def build(self) -> "BM25Index":
+    def build(self) -> BM25Index:
         """Finalise corpus statistics. Must be called before `search`."""
         n = len(self.doc_ids)
         self.avg_len = (sum(self.doc_len) / n) if n else 0.0

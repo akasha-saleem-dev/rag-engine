@@ -1,8 +1,11 @@
 import pytest
 
 from ragengine.chunking import (
-    chunk_document, fixed_window_chunks, sentence_window_chunks,
-    split_sentences, structural_chunks,
+    chunk_document,
+    fixed_window_chunks,
+    sentence_window_chunks,
+    split_sentences,
+    structural_chunks,
 )
 
 TEXT = (

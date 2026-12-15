@@ -83,10 +83,7 @@ def mmr(
         # at lambda_mult=0.5 when relevance and redundancy cancel -- break
         # deterministically toward the better-ranked candidate.
         for i in sorted(remaining):
-            if selected:
-                redundancy = float(np.max(C[i] @ C[selected].T))
-            else:
-                redundancy = 0.0
+            redundancy = float(np.max(C[i] @ C[selected].T)) if selected else 0.0
             score = lambda_mult * float(rel[i]) - (1.0 - lambda_mult) * redundancy
             if score > best_score:
                 best_i, best_score = i, score

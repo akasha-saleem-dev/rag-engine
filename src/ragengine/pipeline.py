@@ -89,7 +89,7 @@ class RAGPipeline:
         for c in chunks:
             self.chunks[c.chunk_id] = c
             self.bm25.add(c.chunk_id, c.text)
-        for c, v in zip(chunks, vectors):
+        for c, v in zip(chunks, vectors, strict=True):
             self._chunk_vectors[c.chunk_id] = v
         self.dense.add([c.chunk_id for c in chunks], vectors)
 

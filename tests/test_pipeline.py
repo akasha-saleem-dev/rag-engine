@@ -5,7 +5,11 @@ from ragengine import HashingEmbedder, PipelineConfig, RAGPipeline
 from ragengine.embeddings import CachedEmbedder
 from ragengine.eval import EvalCase, evaluate
 from ragengine.eval.metrics import (
-    answer_groundedness, ndcg_at_k, precision_at_k, recall_at_k, reciprocal_rank,
+    answer_groundedness,
+    ndcg_at_k,
+    precision_at_k,
+    recall_at_k,
+    reciprocal_rank,
 )
 
 CORPUS = [

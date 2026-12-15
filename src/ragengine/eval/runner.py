@@ -23,7 +23,7 @@ class EvalCase:
     expected_answer: str | None = None
 
     @classmethod
-    def from_dict(cls, d: dict) -> "EvalCase":
+    def from_dict(cls, d: dict) -> EvalCase:
         return cls(
             query=d["query"],
             relevant_doc_ids=list(d.get("relevant_doc_ids", [])),

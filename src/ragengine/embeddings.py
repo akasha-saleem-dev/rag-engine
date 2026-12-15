@@ -110,7 +110,7 @@ class CachedEmbedder(Embedder):
         missing = [t for t in texts if t not in self._cache]
         if missing:
             fresh = self.inner.encode(missing)
-            for t, v in zip(missing, fresh):
+            for t, v in zip(missing, fresh, strict=True):
                 if len(self._cache) < self._maxsize:
                     self._cache[t] = v
         self.hits += len(texts) - len(missing)
