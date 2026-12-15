@@ -24,5 +24,10 @@ jobs:
         run: ruff check .
       - name: Test
         run: pytest --cov=src/ragengine --cov-report=term-missing
+      - name: Corpus reproduces byte-for-byte from its generator
+        run: |
+          python scripts/generate_corpus.py --docs 2000 --queries 400
+          git diff --exit-code -- data/
+
       - name: Retrieval regression gate
         run: python scripts/benchmark.py --fail-under 0.60
