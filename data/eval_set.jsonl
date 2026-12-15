@@ -1,0 +1,20 @@
+{"query": "why is attention quadratic and how does flash attention help", "relevant_doc_ids": ["attention-scaling"], "relevance_grades": {"attention-scaling": 3.0, "continuous-batching": 1.0}}
+{"query": "how does LoRA reduce trainable parameters", "relevant_doc_ids": ["lora-finetuning"], "relevance_grades": {"lora-finetuning": 3.0}}
+{"query": "QLoRA 4-bit quantization single GPU finetuning", "relevant_doc_ids": ["lora-finetuning"], "relevance_grades": {"lora-finetuning": 3.0}}
+{"query": "why combine BM25 with dense retrieval", "relevant_doc_ids": ["hybrid-retrieval"], "relevance_grades": {"hybrid-retrieval": 3.0, "reranking-stage": 1.0}}
+{"query": "reciprocal rank fusion score normalization", "relevant_doc_ids": ["hybrid-retrieval"], "relevance_grades": {"hybrid-retrieval": 3.0}}
+{"query": "cross encoder versus bi encoder cost tradeoff", "relevant_doc_ids": ["reranking-stage"], "relevance_grades": {"reranking-stage": 3.0, "embedding-models": 1.0}}
+{"query": "how should I split documents into chunks", "relevant_doc_ids": ["chunking-strategy"], "relevance_grades": {"chunking-strategy": 3.0}}
+{"query": "continuous batching iteration level scheduling throughput", "relevant_doc_ids": ["continuous-batching"], "relevance_grades": {"continuous-batching": 3.0}}
+{"query": "paged attention KV cache memory fragmentation", "relevant_doc_ids": ["continuous-batching"], "relevance_grades": {"continuous-batching": 3.0}}
+{"query": "BGE small embedding dimensions MTEB", "relevant_doc_ids": ["embedding-models"], "relevance_grades": {"embedding-models": 3.0}}
+{"query": "matryoshka representation learning truncating vectors", "relevant_doc_ids": ["embedding-models"], "relevance_grades": {"embedding-models": 3.0}}
+{"query": "what does ndcg measure for graded relevance", "relevant_doc_ids": ["evaluation-metrics"], "relevance_grades": {"evaluation-metrics": 3.0}}
+{"query": "groundedness metric unsupported claims hallucination", "relevant_doc_ids": ["evaluation-metrics"], "relevance_grades": {"evaluation-metrics": 3.0}}
+{"query": "HNSW efConstruction M parameter graph connectivity", "relevant_doc_ids": ["vector-index-choice"], "relevance_grades": {"vector-index-choice": 3.0}}
+{"query": "product quantization memory compression recall cost", "relevant_doc_ids": ["vector-index-choice"], "relevance_grades": {"vector-index-choice": 3.0}}
+{"query": "when is exact flat search good enough", "relevant_doc_ids": ["vector-index-choice"], "relevance_grades": {"vector-index-choice": 3.0}}
+{"query": "maximal marginal relevance duplicate passages", "relevant_doc_ids": ["context-packing"], "relevance_grades": {"context-packing": 3.0, "hybrid-retrieval": 1.0}}
+{"query": "lost in the middle long context position", "relevant_doc_ids": ["context-packing"], "relevance_grades": {"context-packing": 3.0}}
+{"query": "overlap between adjacent chunks straddling facts", "relevant_doc_ids": ["chunking-strategy"], "relevance_grades": {"chunking-strategy": 3.0}}
+{"query": "recall at k first stage retrieval target", "relevant_doc_ids": ["evaluation-metrics"], "relevance_grades": {"evaluation-metrics": 3.0}}
